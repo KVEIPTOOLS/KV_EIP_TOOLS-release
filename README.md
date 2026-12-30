@@ -4,11 +4,11 @@ KV_EIP_TOOLS の配布用リポジトリ（アプリのアップデート用フ�
 
 *KV_EIP_TOOLS release files and manuals only (no source code).*
 
-## 免責事項
+## 使用上のお願い
 
-**このアプリは自己責任で使うこと。** 使用によって生じた設備の故障・事故・けが・製品の不良・データの消失などの損害について、作成者は責任を負わない。
+**操作するときは、必ず周りの人に声掛けをしてから操作すること。**
 
-*Use this app at your own risk. The author is not liable for any damage, accident, injury, defect or data loss resulting from its use.*
+*Always call out to the people around you before operating.*
 
 ## このアプリについて
 
